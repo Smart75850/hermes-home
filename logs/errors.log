@@ -1,0 +1,4 @@
+2026-06-03 13:30:22,120 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-06-03 13:30:22,128 WARNING gateway.run: No messaging platforms enabled.
+2026-06-10 12:54:59,291 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-06-10 12:54:59,296 WARNING gateway.run: No messaging platforms enabled.

@@ -1,0 +1,33 @@
+# Runtime / state — DO NOT COMMIT
+state.db
+state.db-shm
+state.db-wal
+kanban.db
+gateway.pid
+gateway.lock
+cron/.tick.lock
+skills/.curator_state
+skills/.curator_backups/
+.tmp/
+
+# Caches & runtime data
+memories/
+sessions/
+audio_cache/
+image_cache/
+cache/
+pairing/
+
+# Local secrets
+.env
+.env.local
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor
+.vscode/
+.idea/
